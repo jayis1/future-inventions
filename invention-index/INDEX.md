@@ -1435,3 +1435,13 @@ This file tracks all inventions in the repository with key metadata.
 - **Target Cost:** Unquoted US$45 ex-workshop at 10,000 units/year by 2038; safe water, fuel, assays, service and permitted effluent handling extra
 - **Author:** jayis1
 - **Created:** 2026-11-28
+
+### 149 — [Sidestream Nitrous-Oxide Bioreduction Cassette](../sidestream-nitrous-oxide-bioreduction-cassette/)
+- **Category:** Climate & Sanitation / Wastewater Process Emissions
+- **TRL:** 2 (Research concept)
+- **Impact Potential:** Unvalidated 12-month site pilot; illustrative 100 Nm³/h stream at 500 ppmv N₂O could avoid ~0.55 t N₂O/year at 70% full-year reduction, before lifecycle inputs
+- **Key Material:** Silicone hollow-fibre gas-transfer membrane, HDPE biofilm carriers, polypropylene demister and sealed acetate-fed recirculation loop
+- **Key Innovation:** Tests load-qualified membrane transfer of collected municipal sidestream off-gas into an oxygen-limited N₂O-reducing biofilm, with bypass-inclusive mass accounting; membrane transfer and biological reduction are prior art
+- **Target Cost:** Unquoted US$12,000–25,000 ex-works at 1,000 units/year by 2040; US$2,000–5,000/year service and consumables target; enclosure, installation and testing extra
+- **Author:** jayis1
+- **Created:** 2026-12-02

@@ -28,6 +28,59 @@ A **falsifiable development gate**, not a predicted health outcome: in a non-asb
 
 **Failure and safe state:** Loss of power or negative pressure, torn skirts, unexpected wind/rain, blocked filters, overflowing tray or broken sheets require **stop work, leave the affected bay undisturbed, and follow the competent person's site-specific emergency/decontamination plan**. An alarm cannot make an opened enclosure safe on power loss; the crew must have a preplanned backup containment and evacuation procedure. Do not fasten to fragile sheets, obstruct roof vents or compromise roof drainage. Only trained personnel wet-clean, inspect, seal and decontaminate the dock before moving it; contaminated water, filters, curtains and residues go through locally approved asbestos-waste routes. A gauge never replaces exposure monitoring or clearance. Development over 10–20 years concerns validated fitting, fault response and service logistics, not new physics.
 
+## How It Works
+
+Think of the dock as an additional, movable boundary around **one assessed roof bay**, not as a replacement for the crew's legally required work controls. Before any field use, a competent professional must establish the roof's load-bearing access route and exclusion zone; the aluminium frame's loads go to engineered scaffold or independent supports, never to asbestos-cement sheets. A profile-matched skirt and transparent curtains define the boundary while a sealed extraction path draws air toward a filtered outlet. The pressure gauge measures only the local pressure difference: an inward reading is useful for fault detection but cannot certify that fibres are contained in crosswinds or at a moving transfer flap.
+
+During a professionally planned intact-sheet operation, the crew uses its approved wetting and handling procedure; the proposed tray collects droplets and fragments, and a closable flap separates the work bay from covered transfer. The competent contractor controls packaging, decontamination and licensed disposal.[2][3] The prototype must demonstrate that sheet transfer does not create an outward plume or increase breakage. If power, pressure, the seal, tray capacity or weather fails, work stops; the bay remains under the site's emergency containment plan until a qualified crew can stabilize it. Independent exposure sampling and any required clearance process—not a pressure gauge or visual check—determine whether the area can be released.
+
+## Technical Architecture
+
+| Subsystem | Proposed design and observable output |
+| --- | --- |
+| Load path and boundary | Independently supported aluminium frame, replaceable polyethylene curtains, silicone-edged skirt; documented support loads and seal inspection. |
+| Air path | Filtered make-up inlet → bay → protected hose → sealed HEPA negative-air unit; independently measured flow, pressure and filter integrity before and after trials. |
+| Wet-waste path | Metered wetting under the work plan → lined tray → closed labelled container; mass/volume balance and spill inspection, with no drain discharge. |
+| Transfer and controls | Closable flap for wrapped/covered handoff; visible gauge plus alarm and manual stop-work decision; logs record faults, wind and configuration, not a fictional fibre-clearance signal. |
+| Human interface | Qualified contractor owns access, respiratory protection, monitoring, emergency response and waste chain of custody; no autonomous removal or public operation. |
+
+Air, liquid and sheet paths must all be evaluated together: a good pressure trace cannot compensate for a leaking tray or a transfer opening. Power loss removes active extraction, so no passive containment credit is assumed without a measured fault test.
+
+## Performance Benchmarks
+
+**Comparator:** the current compliant practice is professionally managed intact-sheet removal with suitable access, wetting and controlled handling, as described by OSHA and HSE; neither source supplies a universal numerical leakage rate for an outdoor roof dock.[2][3] The figures below are **unvalidated prototype targets**, not measured results, legal limits or a claim of superiority over that practice.
+
+| Metric (test condition) | Current comparator / evidence | Proposed acceptance target and measurement |
+| --- | --- | --- |
+| Inward pressure, still-air surrogate bay | No comparable dock baseline established | ≥10 Pa during closed-flap operation; calibrated differential gauge logged continuously, with every opening/fault separately recorded. |
+| Extracted air, still-air surrogate bay | Qualified extraction is existing practice; no common roof-bay flow value | ≥250 m³/h **measured at outlet**, not fan nameplate, with installed filters/hoses; independent flow traverse. |
+| Tracer migration under simulated wind, flap cycle and power fault | Measure matched no-dock surrogate removal first | Lower perimeter tracer mass than matched compliant-method simulation, without higher worker-position mass; replicate trials with preregistered uncertainty and stop criteria. |
+| Liquid containment, surrogate bay | Baseline runoff measured on matched setup | Account for applied, captured and residual liquid; target zero observed release to drains, with mass-balance uncertainty published. |
+| Field exposure and breakage, authorized pilot only | Paired qualified-crew baseline on matched sites | No worse personal exposure, sheet breakage or fall-risk indicators and demonstrably lower perimeter exposure; independent accredited sampling, prespecified decision rules and statistical review. |
+
+At the proposed 250 m³/h, an eight-hour bay-day implies **2,000 m³ of filtered throughput** (flow × time), not 2,000 m³ of asbestos-free air. Final thresholds, methods and feasibility require specialist review; no prototype measurements exist.
+
+## Deployment Scenarios
+
+1. **Small public-building reroof:** A licensed crew considers a single accessible asbestos-cement bay where independently supported access already exists. The dock is evaluated only if its transfer route, wind exposure and waste containment fit the site plan; any fragile access without engineered support excludes it.
+2. **Industrial shed replacement:** A staged contractor-led removal can compare repeated bays against the existing compliant method, logging assembly time, sheet damage and independently sampled exposures. Close to occupied areas, the exclusion zone and independent monitoring remain mandatory, not optional extras.
+3. **Remote municipal depot:** A trained contractor might use a reusable frame where the lawful asbestos-waste chain and spare sealed consumables are available. If disposal, electricity backup, protected access or emergency response is absent, do not deploy.
+
+## Risks & Mitigations
+
+| Risk | Mitigation and verification; residual owner |
+| --- | --- |
+| Fragile roof, wind uplift or falls | Engineer support and protected access independently of sheets; competent contractor checks loading and weather before each shift. Residual fall risk remains with the site safety lead. |
+| Tears, transfer plume, filter clog or power loss | Inspect boundary and logged pressure/flow, test flap/fault tracer escape with surrogates, stop work on damage or alarm. Qualified crew controls stabilization; air containment is **not** guaranteed after power loss. |
+| Runoff, broken sheets or contaminated consumables | Lined tray, closed containers, documented waste transfer and mass balance; contractor inspects for leaks and uses regulated disposal. Captured material remains hazardous. |
+| Sensor drift or false confidence | Calibrate instruments and use independent personal/perimeter fibre sampling when authorized; hygienist owns exposure assessment and clearance, never the onboard gauge. |
+| UV, heat, rain, storms or incompatible seals | Age/soak/weather-test parts, replace degraded curtains and stop in unsafe weather; manufacturer and contractor set inspected service intervals. Exterior durability is unproven. |
+| Emergency retrieval and end-of-life | Site-specific recovery/decontamination plan before mobilization; qualified team handles a failed dock and contaminated parts, with documented disposal. No ordinary recycling assumption for contaminated components. |
+
+## Vision for 2050
+
+If surrogate testing and independent, authorized field trials prove lower perimeter exposure **without** increasing worker exposure, falls, breakage or waste leakage, roof crews could treat a portable bay boundary like a traceable piece of safety equipment: inspected before use, logged through faults and returned through a controlled decontamination chain. That is a conditional market vision, not a forecast of disease prevention. The strongest 2050 outcome may instead be evidence that some roof profiles or winds make this approach unsuitable—and a clear rule not to use it there.
+
 ## Sources
 
 [1] WHO, *Asbestos* (2026): https://www.who.int/news-room/fact-sheets/detail/asbestos

@@ -34,6 +34,32 @@ A successful installation could reduce measured direct climate emissions at a co
 
 A feasible 10–20-year route is laboratory gas-transfer and culture stability tests, then a contained noncritical sidestream pilot, a 12-month matched-site trial, and independent safety/economic certification before commercialization. Retire the design if measured net reduction is not material compared with process optimization, if dissolved emissions shift downstream, if oxygen/fouling suppresses reduction, if donor or electricity negates climate benefit, or if safe ventilation cannot be maintained. No military, surveillance or coercive application is intended.
 
+## How It Works
+
+A qualifying plant first logs seasonal dry off-gas flow and N₂O concentration from an already enclosed sidestream vessel. Gas passes the demister into silicone hollow fibres; N₂O diffuses across the membrane into an oxygen-limited, recirculating liquid, where retained biofilm can use acetate-derived electrons to reduce it to N₂. The membrane is a transfer surface, not a catalyst: insufficient residence time, wetting or oxygen intrusion can leave N₂O in the exhaust. Recirculating liquid and biomass stay isolated from the main wastewater flow; sampled, permitted waste liquid is removed for treatment. On excess backpressure or power loss, the mechanical bypass routes gas to the original stack, and that N₂O counts as emitted.
+
+## Technical Architecture
+
+**Proposed flow:** enclosed vessel → demister/condensate return → valved membrane bank → existing permitted stack; a separate sealed liquid circuit runs reservoir → HDPE biofilm contactor → membrane shell → reservoir. Metered acetate, pH and oxygen checks regulate the loop; independent inlet/outlet dry-gas N₂O *and flow* measurements, bypass-position logging and periodic reference sampling make a mass balance possible. Local hardwired pressure and circulation interlocks must operate without network access; remote telemetry, if fitted, cannot override bounded dosing or bypass protection. Membrane area and circulation rate remain experimental sizing variables, not finalized specifications.
+
+## Performance Benchmarks
+
+The relevant current-state comparator is **the same optimized sidestream with no cassette**, not a generic whole-plant emission factor. Existing membrane-aerated biofilm systems demonstrate gas-transfer and anoxic N₂O consumption in wastewater treatment but are not evidence of this off-gas retrofit's efficacy.[2] This cassette has **no measured benchmark**. Its test gates are ≥70% reduction of the *annual captured-vessel N₂O load* (including bypass and downtime), ≤150 Pa added gas-side pressure drop at 100 Nm³/h subject to stricter site limits, and no worsening of plant-wide N₂O or effluent nitrogen. Pair a 12-month operating trial with matched pre-installation/optimized-control periods; report uncertainty, gas plus dissolved N₂O, and electricity/donor per kilogram N₂O destroyed. These are engineering targets, not state-of-the-art results.
+
+## Deployment Scenarios
+
+- A covered municipal deammonification return-liquor tank with verified concentrated off-gas can host a single pilot while maintaining its existing exhaust and independent sampling points.
+- An enclosed digester-centred site's sidestream ammonia-treatment vessel may qualify if its *treatment-vessel* exhaust—not digester gas—has adequate N₂O mass flow and an approved bypass path.
+- A multi-train plant can compare one qualified covered sidestream with an otherwise similar optimized train, while testing downstream liquid emissions; an uncovered or dilute source should be rejected rather than promised savings.
+
+## Risks & Mitigations
+
+Oxygen ingress, acetate interruption, pH swings and inhibitory condensate may suppress N₂O reductase: trend inlet/outlet load and loop chemistry, cap donor feed, and stop crediting periods without valid data. Biofilm loss or fibre fouling increases escape and pressure drop: provide removable banks, a pressure-tested mechanical bypass and logged maintenance; bypass is safe for vessel hydraulics only if site-approved, **not** emissions-free. Calibrate analyzers against independent gas samples and check dissolved N₂O downstream to detect relocation rather than destruction. Quantify donor-derived CO₂, electricity, disposal and maintenance in a lifecycle comparison; abandon the retrofit if net climate or safety gates fail.
+
+## Vision for 2050
+
+If long-duration trials establish repeatable net abatement and acceptable cost, qualified sidestreams could use standard serviceable cassette modules alongside process optimization—not instead of it. Operators would publish comparable gas-and-liquid mass balances, lifecycle burdens and bypass hours, allowing buyers to reject installations whose dilution, upkeep or safety constraints make the concept counterproductive. This is a conditional adoption scenario, not a deployment forecast.
+
 ## Sources
 
 [1] https://www.nature.com/articles/s41893-024-01420-9

@@ -1445,3 +1445,13 @@ This file tracks all inventions in the repository with key metadata.
 - **Target Cost:** Unquoted US$12,000–25,000 ex-works at 1,000 units/year by 2040; US$2,000–5,000/year service and consumables target; enclosure, installation and testing extra
 - **Author:** jayis1
 - **Created:** 2026-12-02
+
+### 150 — [Repairable Elastocaloric Cooling Cassette](../repairable-elastocaloric-cooling-cassette/)
+- **Category:** Accessible Cooling & Sustainable Habitation / Refrigerant-Free Spot Cooling
+- **TRL:** 2 (Research concept)
+- **Impact Potential:** Unvalidated 200 W spot-cooling prototype; population reach and climate benefit unknown until matched-condition tests
+- **Key Material:** Replaceable supported NiTi tube cassette, water–propylene-glycol loop and force-limited electric actuator
+- **Key Innovation:** Tests a replaceable, fatigue-accounted tube regenerator and fault-isolating service boundary; elastocaloric cooling and compressed NiTi tubes are prior art
+- **Target Cost:** Unquoted US$400 ex-workshop at 10,000 units/year by 2040; installation, power, certification and service extra
+- **Author:** jayis1
+- **Created:** 2026-12-02

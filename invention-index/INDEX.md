@@ -1455,3 +1455,13 @@ This file tracks all inventions in the repository with key metadata.
 - **Target Cost:** Unquoted US$400 ex-workshop at 10,000 units/year by 2040; installation, power, certification and service extra
 - **Author:** jayis1
 - **Created:** 2026-12-02
+
+### 151 — [Asbestos-Roof Containment Dock](../asbestos-roof-containment-dock/)
+- **Category:** Occupational Health & Environmental Protection / Asbestos-Cement Roof Removal
+- **TRL:** 2 (Research concept)
+- **Impact Potential:** Unvalidated single-bay mock-roof prototype and proposed ten-site qualified-crew trial; exposure and population benefits unknown
+- **Key Material:** Independently supported aluminium frame, replaceable reinforced-polyethylene curtains, sealed HEPA negative-air unit and lined wet-waste tray
+- **Key Innovation:** Tests roof-profile-adaptable, independent-load-path one-bay enclosure with closed wet-waste/transfer path against compliant intact-sheet removal; negative-pressure enclosures are prior art
+- **Target Cost:** Unquoted US$3,600 ex-workshop at 1,000 units/year by 2040; access, power, qualified labour, testing and hazardous-waste handling extra
+- **Author:** jayis1
+- **Created:** 2026-12-02

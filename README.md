@@ -168,6 +168,7 @@ Design and document technologies that:
 | [Arsenic-Separating Rice Cooker](./arsenic-separating-rice-cooker/) | Concept | Food Safety & Universal Basic Services / Rice Preparation |
 | [Sidestream Nitrous-Oxide Bioreduction Cassette](./sidestream-nitrous-oxide-bioreduction-cassette/) | Concept | Climate & Sanitation / Wastewater Process Emissions |
 | [Repairable Elastocaloric Cooling Cassette](./repairable-elastocaloric-cooling-cassette/) | Concept | Accessible Cooling & Sustainable Habitation / Refrigerant-Free Spot Cooling |
+| [Asbestos-Roof Containment Dock](./asbestos-roof-containment-dock/) | Concept | Occupational Health & Environmental Protection / Asbestos-Cement Roof Removal |
 
 ## Structure
 

@@ -1475,3 +1475,13 @@ This file tracks all inventions in the repository with key metadata.
 - **Target Cost:** Unquoted US$1,400 ex-workshop at 1,000 units/year by 2040; installation, approvals, ecological testing and service extra
 - **Author:** jayis1
 - **Created:** 2026-12-03
+
+### 153 — [Sanitation Backflow Witness Cassette](../sanitation-backflow-witness-cassette/)
+- **Category:** Sanitation & Disaster Resilience / Flood Sewer Backflow
+- **TRL:** 2 (Research concept)
+- **Impact Potential:** Unvalidated ten-site, two-rainy-season comparison; exposure and health benefit unknown
+- **Key Material:** Polypropylene keyed housing, twin EPDM-seated flaps, 316 stainless or polymer sealing rings, mechanical float indication
+- **Key Innovation:** Tests dual independently serviceable seats with inter-seat wet leak check and no-use indication against maintained certified backwater valves; check valves are prior art
+- **Target Cost:** Unquoted US$180 ex-workshop at 10,000 units/year by 2040; US$120–400 installation target only in a compatible accessible chamber; excavation, permits and service extra
+- **Author:** jayis1
+- **Created:** 2026-12-03

@@ -1485,3 +1485,13 @@ This file tracks all inventions in the repository with key metadata.
 - **Target Cost:** Unquoted US$180 ex-workshop at 10,000 units/year by 2040; US$120–400 installation target only in a compatible accessible chamber; excavation, permits and service extra
 - **Author:** jayis1
 - **Created:** 2026-12-03
+
+### 154 — [Slope Drain Outlet Manifold](../slope-drain-outlet-manifold/)
+- **Category:** Disaster Resilience & Universal Basic Services / Shallow-Slope Drainage
+- **TRL:** 2 (Research concept)
+- **Impact Potential:** Unvalidated 20-section, two-wet-season field comparison; landslide and health benefits unknown
+- **Key Material:** Geotextile-wrapped HDPE laterals, polypropylene manifold, replaceable silt cups and separate reference piezometer
+- **Key Innovation:** Tests branch-isolated outlet service and independent head measurement against maintained conventional drains; horizontal drainage and geotextile wicks are prior art
+- **Target Cost:** Unquoted US$250 ex-workshop for six-branch manifold at 1,000/year by 2040; laterals, engineering, installation and service extra
+- **Author:** jayis1
+- **Created:** 2026-12-03

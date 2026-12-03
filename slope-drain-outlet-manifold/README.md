@@ -28,6 +28,50 @@ A first controlled campaign should test flow and head loss in sand/silt/clay mix
 
 Sites with no positive head at the relevant interface cannot demonstrate this effect and must not be counted as successes. Even a measured head reduction cannot prove prevention of landslides: slope geometry, soil strength and other failure modes require independent geotechnical assessment. A 10–20-year route is laboratory fouling tests, monitored pilot slopes, independent stability and environmental review, then locally serviceable manufacture only where lifecycle evidence supports it. The longer-term aim is fewer unmanaged shallow-slope drainage failures for hillside communities, not a claim of lives saved. No military, surveillance or coercive application is intended.
 
+## How It Works
+
+A qualified engineer first confirms a shallow perched-water interface with soil logs, seasonal head readings and a stable, lawful discharge route. The HDPE laterals are placed at the intercepted layer with a soil-compatible geotextile; the borehole annulus is sealed where needed so rainfall cannot follow the installation into the slope. Groundwater enters through the filter, moves downhill under available hydraulic head, passes through a removable silt cup and visible branch window, then leaves through a common manifold to a protected receiver. This is **subsurface-water interception**, not a surface-runoff gutter. A flowing outlet only proves water is being conveyed, not that effective stress has improved at the failure surface.
+
+For maintenance, staff read each window and the independent piezometer from stable ground after safe weather conditions return. They close and service one branch at a time, retaining captured fines for approved disposal; flushing must be captured at the outlet, never injected back into a suspect slope. If the common discharge blocks or the receiver floods, the design must not allow pressurized backflow into the soil: the site engineer specifies an inspectable air gap and a separately protected overflow to an approved route. If neither can be built, **do not install**. An overflow is not a substitute for inspection or a slope-stability assessment.
+
+## Technical Architecture
+
+- **Ground interface:** six proposed 2–5 m geotextile-wrapped HDPE laterals, sized and located from site permeability and soil gradation; a separate sealed reference piezometer provides an independent head measurement. Materials and lengths are proposed, not a universal design.
+- **Branch module:** accessible polypropylene fittings, capped isolation/flush access, silt cup and transparent flow window; each branch is independently serviced so one clogged branch need not be opened into another.
+- **Discharge boundary:** open-air common outlet, erosion-protected conveyance and approved receiver, with outlet and overflow capacity checked for peak flow, debris, submergence and downstream ownership. Positive grade and outlet elevation must be surveyed; a nominal 0.3 m difference does not guarantee 0.3 m usable head after friction and silt losses.
+- **Data and decisions:** rainfall and upstream head → branch flow/head-loss observations → receiving-channel erosion and slope movement surveys → engineer's retain, clean, redesign or abandon decision. No sensor, alarm or software is required; staff-gauge readings are not an evacuation signal.
+
+## Performance Benchmarks
+
+| Measure | Published comparator / present state | Proposed acceptance target (not measured) |
+| --- | --- | --- |
+| Drain output | An instrumented wick-drain test embankment reported almost 40 L/h per drain under induced infiltration and simulated rainfall [3]; different soil, drain and head conditions preclude direct equivalence. | At least 0.5 L/min (30 L/h) **per branch** in a clean-water bench rig at 0.3 m available elevation difference, then repeat with sediment and a deliberately blocked branch; record actual head and loss. |
+| Header and outlet | Conventional horizontal drains and controlled discharge are established practice [2][3]; no published manifold comparison is established here. | Convey six target branches simultaneously (3 L/min = 0.05 L/s) without upstream backwater in the test rig; prove protected overflow and safe no-backflow behavior under blocked/submerged-outlet tests. This is a minimum prototype test, **not** a field design-storm rating. |
+| Slope response | USGS found a simple trench drain can have only a small effect on perched-water thickness in transient vertical infiltration [1]. | In a 20-section, two-wet-season matched field study, seek at least 0.1 m lower median peak *positive* piezometric head versus maintained conventional drainage after rainfall/antecedent-moisture adjustment; measure movement and scour too. |
+| Service and cost | Published wick-drain installation costs of US$9–20/m are historical, site-specific figures [3], not a quote for this retrofit. | Log branch failures, cleaning time, full installed and annual costs against a maintained conventional installation; US$250 is only the unquoted ex-workshop manifold goal, not total installed cost. |
+
+Before field deployment, the engineer must calculate the site design inflow, head-loss budget, receiver capacity and outlet shear/erosion protection; the clean-water bench rating alone cannot size storm discharge. No prototype measurements or demonstrated stability benefit are claimed.
+
+## Deployment Scenarios
+
+1. **Roadside cut with a mapped perched layer:** a highway authority can reach an upper service platform without exposing crews to an active slide, and an engineered lined ditch accepts the discharge. Compare the retrofit with the authority's maintained drains under matched storms.
+2. **Terraced hillside settlement with a legal drain easement:** install only after checking adjacent foundations, household water pathways and ownership of the receiver; a blocked common outlet must not divert runoff into homes. Community observers can report visible problems, but licensed staff interpret head and movement.
+3. **Accessible earthen embankment at a monitored pilot site:** instrument shallow groundwater and a matched conventional-drain section for two wet seasons. Exclude deep failures, no positive head, unsafe access and discharge routes that could scour the toe.
+
+## Risks & Mitigations
+
+| Failure mode | Design and test response | Residual risk |
+| --- | --- | --- |
+| Wrong wet-layer elevation or insufficient soil permeability | Confirm stratigraphy and baseline head; reject or relocate laterals after professional review. | Dry drains or unchanged pressure despite clear windows. |
+| Filter clogging, soil piping, joint leakage or settlement | Match filter to soil; test fouling/soil loss, inspect cups and joints, isolate and replace individual branches. | Hidden loss of capacity between inspections. |
+| Shared outlet blocked, frozen or submerged | Test worst-case common-header backwater and overflow; require protected open-air break and an authorized backup route, otherwise reject site. | Positive head may return during storms; monitoring does not provide protective capacity. |
+| Concentrated discharge scours toe or harms neighbors | Size and armor conveyance and receiver for site-specific design flow; inspect after storms and stop use if erosion appears. | Extreme events and downstream changes can exceed design. |
+| Construction or maintenance destabilizes slope | Qualified geotechnical design, safe-ground access, sealed boreholes and stop-work criteria for movement or unsafe weather. | Unmodeled deep or independent failure modes remain. |
+
+## Vision for 2050
+
+If long-term comparative studies demonstrate a real pressure response at acceptable lifecycle cost, municipal slope teams could treat each accessible drain outlet as a maintainable, auditable asset rather than an invisible pipe. Local technicians would replace standard branch parts and record head, flow and receiver condition before the next wet season. This is a conditional scenario, not a forecast of landslides prevented; where conventional drains perform as well or safe discharge cannot be assured, they remain the better option.
+
 ## Sources and prior art
 
 [1] USGS, *Drainage effects on the transient, near-surface hydrologic response of a steep hillslope to rainfall* (2006): https://www.usgs.gov/publications/drainage-effects-transient-near-surface-hydrologic-response-a-steep-hillslope-rainfall

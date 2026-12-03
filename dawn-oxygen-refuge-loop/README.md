@@ -34,6 +34,48 @@ A screened intake can still impinge larvae or clog with debris; test local face 
 
 Bench-test oxygen transfer and venting over the expected temperature and organic-load envelope, then conduct a fisheries-reviewed one-pool pilot, followed by matched-season replications. Field deployment in a 10–20-year horizon is a *goal conditional on* ecological, electrical and local waterway approvals, not an established readiness claim.
 
+## How It Works
+
+A night-time DO survey identifies the hour and fish-accessible depth at which intervention might matter. The guarded intake sits above sediment; a 24 V pump draws only from that pool, while a screened blower brings ambient air into a vented contact chamber. Gas and water exchange oxygen across the air–water interface; undissolved bubbles exit through the vent rather than through the fish-facing return. The submerged diffuser sends the water back at low local velocity. No oxygen is created: electrical energy moves water and air, and the atmosphere supplies the oxygen. Before each trial, calculate saturation at measured temperature, pressure and salinity using USGS DOTABLES; at near-saturation DO the proposed 2 mg/L gain may be physically unattainable.[3]
+
+Across-loop transfer is `Q × (DO_out − DO_in)`: at 1 L/s and 2 mg/L, that is 2 mg/s or 7.2 g/h. It is not retained oxygen. A refuge balance must subtract fish and microbial respiration, sediment oxygen demand and exchange with untreated water; three-dimensional DO surveys determine whether fish can reach a persistent zone. Start before the documented pre-dawn minimum, not only after solar generation begins. If intake flow, venting, temperature, DO probes or battery health fails, stop and notify an operator; shutting down protects equipment but **does not preserve the refuge**. An approved site-specific contingency is mandatory.
+
+## Technical Architecture
+
+- **Wet path:** removable broad-area intake screen → low-head pump → replaceable coarse-pore contact chamber with screened blower and atmospheric vent → submerged distributed return, all in one pool. Specify food-compatible wetted fittings and replaceable screen mesh after local ecological review; no cross-catchment plumbing.
+- **Power and control:** 600 Wp PV → protected charge controller → 1.5 kWh usable LiFePO4 battery → fused 24 V DC pump/blower. A controller logs flow, power, inlet/outlet DO, independent fish-depth DO and water temperature; low-battery and fault alarms reach a human. Protected wiring and flood elevation are site-specific design requirements.
+- **Data flow:** time-stamped `flow × DO difference` estimates transfer; spatial probes record the actual ecological endpoint. Calibrate DO probes against a reference, compare paired readings before operation, and flag fouling/drift or disagreement. A single high outlet reading cannot certify a pool. Keep raw logs, calibration records and stoppages for independent review.
+
+## Performance Benchmarks
+
+All device figures below are **unmeasured design targets or calculations**, not field benchmarks. EPA's published DO criteria distinguish warmwater and coldwater fish and life stages; its 1986 criteria, reproduced in the EPA factsheet, include warmwater one-day minima of 3 mg/L for other life stages and 5 mg/L for early stages, not universal refuge setpoints.[2] Site authorities choose the actual threshold.
+
+| Metric and conditions | Current comparator or limit | Proposed target / test |
+| --- | --- | --- |
+| Across-loop oxygen transfer at 1 L/s, actual warm-pool temperature | Maintained conventional pond aerator: **not yet measured in matched conditions** | 2 mg/L inlet-to-outlet increase = 7.2 g/h; paired calibrated probes and flowmeter |
+| Electrical intensity at 50 W combined draw | Conventional aerator: **site-specific kWh and oxygen transfer must be measured** | 0.144 kg O₂/kWh at design point (7.2 g/h ÷ 0.05 kW); no efficiency advantage claimed |
+| Hydraulics at 1 L/s and ≤0.5 m lift | Ideal hydraulic minimum at 0.5 m = 4.9 W, before pump and pipe losses | ≤50 W total pump + blower; measure loaded power and head |
+| Pre-dawn fish-depth DO, 12-week hot-season pilot | Site-matched maintained aerator and untreated control where ethical; EPA criteria vary by life stage[2] | Reduce hours below locally approved threshold without injury; magnitude unknown until trial |
+| Autonomy at 50 W | No direct comparator; cloud and ageing alter PV recharge | 0.6 kWh per 12-hour night; 1.5 kWh usable battery holds 2.5 such nights ideally, **less** with reserve and losses |
+
+The 0.144 kg/kWh figure is a deliberately bounded **across-loop** ratio, not standard oxygen transfer efficiency in clean water, whole-pool net oxygen gain or proof of superiority over established aerators. Use simultaneous matched-temperature, matched-flow trials to compare those endpoints fairly.
+
+## Deployment Scenarios
+
+1. **Isolated drought pool:** a conservation authority surveys species, connectivity, daily DO and sediment; one removable loop is trialed only if fish can enter and leave the oxygenated zone and permitting allows it.
+2. **Municipal urban pond during a bloom-collapse alert:** a maintenance crew places a monitored unit near a bank, logs pre-dawn gradients and compares it with an existing maintained aerator; nutrient abatement remains the primary remedy.
+3. **Watershed-cooperative seasonal loan:** a shared kit moves between screened, approved sites after decontamination, with site-specific battery/solar sizing and local fishery stop rules rather than unattended permanent installation.
+
+## Risks & Mitigations
+
+Warm water, altitude and salinity lower the oxygen ceiling; calculate local saturation first.[2][3] High sediment or algal oxygen demand can consume the entire 7.2 g/h target: premeasure a diel mass balance and reject undersized sites. Fouling can both starve the pump and bias DO readings: use differential flow alarms, independent spatial measurements, scheduled cleaning and reference checks. Deep suction can entrain anoxic sediment or destroy stratification; map depth/temperature and use shallow guarded withdrawal, with turbidity and temperature stop rules. Screens may still injure larvae, while a shrinking refuge may crowd fish or concentrate predators: independent fisheries review must test intake velocity, access and animal behavior. Vent blockage, excess gas, electrical flooding and battery outage require physical vent testing, protected low-voltage wiring, reserve planning and a human response; an alarm alone is not a rescue plan. Do not deploy where harm cannot be monitored or reversed.
+
+## Vision for 2050
+
+If replicated trials show fish-accessible benefit without ecological harm, watershed crews could use modular loops as temporary, accountable drought-season infrastructure: each installation would publish DO, uptime, energy and maintenance records, and each would leave when flow or habitat restoration makes it unnecessary. The ambition is a measured bridge to healthier catchments, **not** to normalize chronic pollution or claim that a small oxygen pocket repairs a river. See [ROADMAP.md](ROADMAP.md) and [IMPACT_ANALYSIS.md](IMPACT_ANALYSIS.md) for conditional gates and scenario arithmetic.
+
 ## Sources
 
 [1] https://www.epa.gov/national-aquatic-resource-surveys/indicators-dissolved-oxygen — EPA Indicators Dissolved Oxygen
+[2] https://www.epa.gov/system/files/documents/2021-07/parameter-factsheet_do.pdf — EPA Dissolved Oxygen Factsheet
+[3] https://water.usgs.gov/water-resources/software/DOTABLES — USGS DO solubility tables

@@ -1495,3 +1495,13 @@ This file tracks all inventions in the repository with key metadata.
 - **Target Cost:** Unquoted US$250 ex-workshop for six-branch manifold at 1,000/year by 2040; laterals, engineering, installation and service extra
 - **Author:** jayis1
 - **Created:** 2026-12-03
+
+### 155 — [Community Seed Viability Vault](../community-seed-viability-vault/)
+- **Category:** Food Security & Crop Diversity / Community Planting-Seed Storage
+- **TRL:** 2 (Research concept)
+- **Impact Potential:** Unvalidated 25 kg, 25-lot, 12-month pilot; crop-establishment and livelihood benefits unknown
+- **Key Material:** Individually gasketed metal or HDPE vessels, guarded indicator-silica sachets, passive humidity indicators and physical lot cards
+- **Key Innovation:** Tests accession-isolated moisture witnesses and germination-gated release against ordinary airtight jars; desiccants and seed storage are prior art
+- **Target Cost:** Unquoted US$260 ex-workshop at 10,000 cabinets/year by 2038; calibrated meter, assays, installation and service extra
+- **Author:** jayis1
+- **Created:** 2026-12-03

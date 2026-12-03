@@ -172,6 +172,7 @@ Design and document technologies that:
 | [Dawn Oxygen Refuge Loop](./dawn-oxygen-refuge-loop/) | Concept | Freshwater Restoration & Disaster Resilience / Drought-Pool Oxygen Refuge |
 | [Sanitation Backflow Witness Cassette](./sanitation-backflow-witness-cassette/) | Concept | Sanitation & Disaster Resilience / Flood Sewer Backflow |
 | [Slope Drain Outlet Manifold](./slope-drain-outlet-manifold/) | Concept | Disaster Resilience & Universal Basic Services / Shallow-Slope Drainage |
+| [Community Seed Viability Vault](./community-seed-viability-vault/) | Concept | Food Security & Crop Diversity / Community Planting-Seed Storage |
 
 ## Structure
 

@@ -30,6 +30,42 @@ Silica drying, hermetic seed containers, and germination testing are established
 - **Safe service:** open one vessel at a time in the driest available conditions; close quickly and let any cooled container equilibrate before opening to avoid condensation. Regenerate removed sachets outside the seed room in a guarded, vented box only to a measured dry-mass endpoint using a temperature qualified for that silica/indicator; cool and cap them before swapping. Solar heat is optional and its delivered energy and cycle time must be metered; no passive phase-change pack is claimed to lower average storage temperature. Prolonged cloud or heat above the validated seed-storage temperature calls for spare dry sachets, retesting, relocation to cooler storage, or earlier planting.
 - **Stop condition:** if lots fail viability relative to plain airtight vessels, or cabinet/assay cost per usable seed exceeds a locally accessible alternative, do not scale. No surveillance, control, or military function is part of the design.
 
+## How It Works
+
+A seed steward accepts a lot only after recording its owner, species, provenance, harvest date, permissions and an intake germination test. An appropriate local protocol identifies orthodox seed and a safe drying endpoint; recalcitrant, intermediate and uncertain lots go to specialist storage, not this cabinet.[1][2] The steward dries eligible seed outside the vessel, measures equilibrium RH (eRH) at a recorded temperature, and seals at most 1 kg in a labeled vessel with a physically separated, weighed 40 g dry silica sachet. The sachet absorbs small subsequent moisture ingress; it cannot safely dry freshly harvested wet seed.
+
+At scheduled visits, the steward checks the exterior indicator and gasket, logs temperature and independently measures eRH with a calibrated meter on a representative, briefly opened vessel. One vessel is opened at a time; each opening and withdrawal is entered on its paper lot card and duplicated in an offline ledger. Species-specific germination subsamples at intake, six months and 12 months decide release, not indicator color. A warning or missed threshold quarantines that lot pending retest, seal repair, regeneration with documented parentage, or replacement from a separate backup. The unpowered cabinet needs shade and inspection, not an imaginary cooling effect.
+
+## Technical Architecture
+
+**Physical path:** cleaned, qualified seed → validated drying → identified vessel and separated silica → gasket seal → shaded, screened cabinet → controlled retrieval. Each lot has its own moisture boundary; an optional solar box heats *removed* silica away from seeds, with dry mass and cool-down verified before reuse. A spare dry sachet bridges cloudy periods. The cabinet has no active thermal control; when ambient temperatures exceed the species-validated envelope, relocate or shorten the holding period.
+
+**Evidence path:** signed intake card and unique lot ID → paired inside/outside labels → log of eRH, temperature, sachet mass, germination replicates and withdrawals → duplicate paper records kept separately. A calibrated portable meter and independent thermometer audit passive indicators; log calibration date and investigate drift. An outage changes no storage function, but stops electronic logging if fitted: continue on paper, then reconcile entries. Two-person checks on contested identities and custody prevent a good sensor from certifying the wrong lot. A release decision requires both permission and a passing species-specific assay; no cloud dependency or automated viability verdict.
+
+## Performance Benchmarks
+
+All figures below are **design targets or trial conditions, not measured prototype results**. For 25 split source lots of qualified orthodox seeds (intake germination ≥85%), compare identical 1 kg vessels with and without silica under the same logged 20–35 °C, 60–90% external RH exposure for 12 months. A separately managed refrigerated collection is a reference, **not** an equivalent unpowered control. At intake, six and 12 months, use species-appropriate replicate germination protocols, distinguish dormancy from death, and report absolute germination, percentage-point change, and each lot's final/baseline percentage ratio with confidence intervals; stratify by crop and starting quality rather than pooling a misleading average. The proposed ≥80% within-lot ratio is a go/no-go hypothesis, not a guarantee of planting quality; the locally agreed absolute planting threshold is a separate release gate.
+
+Track internal eRH (target ≤25% only where species protocol permits), measured ingress and silica mass, excursions, labeling errors, retrieval time, assay consumption, and cost per *passing* lot-year. Current practice is plain sealed containers or controlled-drying/cold-storage genebanks as described by FAO; the latter controls temperature while this cabinet does not.[1] No defensible like-for-like state-of-the-art numerical advantage or longevity figure is established for this pilot. Pre-register matched-lot comparison and retain raw logs; failure to beat ordinary airtight jars on viable-seed retention and full service cost stops scaling.
+
+## Deployment Scenarios
+
+- **Farmer cooperative:** a trained elected steward manages 25 locally adapted seed lots, with owners' distribution permissions on each card. Before each planting season, members request lots, and the steward checks germination and logs the withdrawal; replenishment is sourced from documented growers rather than silently mixing harvests.
+- **Community seed library in a humid district:** a library holds short-season orthodox seed in shaded premises, inspects seals on a published schedule, and keeps duplicate records at a second site. Seeds failing identity or viability checks are not lent; a partner laboratory handles dormancy questions and pathogen screening.
+- **Disaster recovery network:** two communities hold separated backup collections under reciprocal consent agreements, so a flood or fire does not destroy both. Transfers follow local seed-movement and phytosanitary rules; the passive cabinet does not replace a certified conservation genebank.
+
+## Risks & Mitigations
+
+- **Heat, condensation or water ingress:** log temperature and eRH; shade and elevate cabinets, inspect seals and indicator changes, quarantine exposed lots, and retest germination after excursions. Silica cannot compensate for sustained heat.
+- **Sensor drift and deceptive indicators:** compare portable meters to a calibrated reference, record calibration, and use blind replicate germination tests; a dry reading never proves viability.
+- **Pests, mixing and provenance loss:** screen the cabinet, inspect each vessel, reconcile inside/outside labels against the paper ledger, open one accession at a time, and isolate ambiguous lots rather than release them.
+- **Biology and regeneration:** exclude incompatible storage classes, distinguish dormant from dead seeds, and use locally validated test methods. When replenishing, document source population and breeding isolation to avoid narrowing diversity through repeated selection.
+- **Access and financial continuity:** community-set custody and benefit-sharing rules govern withdrawal, while a second custodian holds backup records. Budget assays, staff time, gasket replacements and off-site duplicates; if maintenance or consent fails, pause distribution and arrange a trusted handover.
+
+## Vision for 2050
+
+If matched trials demonstrate an advantage over affordable airtight jars, networks of locally repairable, community-governed vaults could give growers a traceable planting-seed reserve through humid seasons without dependence on power or subscriptions. Regional genebanks would still preserve long-term diversity and handle difficult species; the small vault would serve as a practical, auditable bridge between those collections and a planting decision. This is a conditional vision, not a forecast of adoption or crop yields.
+
 ## Sources
 
 [1] https://www.fao.org/4/i3394e/i3394e.pdf — FAO Genebank Standards 2013

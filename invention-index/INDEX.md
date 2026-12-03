@@ -1465,3 +1465,13 @@ This file tracks all inventions in the repository with key metadata.
 - **Target Cost:** Unquoted US$3,600 ex-workshop at 1,000 units/year by 2040; access, power, qualified labour, testing and hazardous-waste handling extra
 - **Author:** jayis1
 - **Created:** 2026-12-02
+
+### 152 — [Dawn Oxygen Refuge Loop](../dawn-oxygen-refuge-loop/)
+- **Category:** Freshwater Restoration & Disaster Resilience / Drought-Pool Oxygen Refuge
+- **TRL:** 2 (Research concept)
+- **Impact Potential:** Unvalidated 1 L/s local oxygenation trial; pool-scale DO and ecological benefits unknown until matched field tests
+- **Key Material:** Guarded intake, low-head 24 V DC pump, vented air-contact chamber, LiFePO4 battery and PV array
+- **Key Innovation:** Tests a dawn-qualified, locally monitored side-stream oxygen refuge in an isolated drought pool against maintained conventional aeration; air-water transfer is prior art
+- **Target Cost:** Unquoted US$1,400 ex-workshop at 1,000 units/year by 2040; installation, approvals, ecological testing and service extra
+- **Author:** jayis1
+- **Created:** 2026-12-03

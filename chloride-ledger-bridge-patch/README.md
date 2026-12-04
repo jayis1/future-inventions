@@ -33,6 +33,47 @@ If independently validated over 10–20 years, local bridge owners could get a d
 - Obtain before/after chloride depth profiles at matched locations, concrete condition and corrosion surveys; keep a matched untreated or conventional-treatment control and follow up annually for at least five years. Pre-register measurement uncertainty and failure criteria. Stop if corrosion recurs, chemistry damages concrete, exposure risk rises or retained effluent lacks an approved disposal route. Reducing chloride near the steel is not proof of structural adequacy or permanent passivation.[2][3]
 - No cloud, location surveillance or personal tracking is needed; paper or local audit records identify only the site and pad. Pilot only under a bridge authority's permitted, independently monitored research program.
 
+## How It Works
+
+A qualified engineer first maps rebar, cracks, chloride-by-depth and existing deterioration; the patch is for a bounded, sound, accessible area, not for spalled or structurally deficient concrete. On an approved test specimen or permitted bridge pilot, the restrained HDPE tray seats its EPDM seal around the treatment area. An electrolyte-wetted liner maintains ionic contact between concrete and titanium-mesh anode without an open pond. The isolated supply makes the connected reinforcing steel cathodic; negatively charged chloride moves through concrete pore solution toward the positive anode. This is *migration*, not a chemical destruction of chloride, and extraction is nonuniform around steel and through the cover.[1]
+
+Meter input and recovered liquid independently; assay both for chloride and retain blanks to catch contamination. Log current and voltage while a separate leak sensor, bunded tank and shutoff supervise the circuit. After de-energizing and capturing waste, an independent lab compares paired before/after cores by depth alongside condition surveys. A capture ledger can establish accountability for liquid, but cannot substitute for concrete sampling or prove that steel is safe. Engineer-reviewed surface protection and continued inspection address re-entry of chloride.[1][2]
+
+## Technical Architecture
+
+- **Mechanical/chemical boundary:** replaceable absorbent liner inside restrained HDPE tray; EPDM seal and secondary bund route all free liquid to a labeled, closed tank. Match substrate and weather exposure before selecting a seal; inspect for bypass at cracks and joints.
+- **Electrical boundary:** reusable titanium mesh, individually identified sealed leads, isolated current-limited DC supply, independent trip circuit and ground-fault protection. A fault or interrupted return path latches treatment off pending inspection; no unattended restart.
+- **Evidence path:** calibrated input/output volumes → sealed samples and lab chloride assays → time-stamped current/voltage log → depth-resolved core results and engineer sign-off. An offline, site-specific ledger retains calibration, chain of custody, uncertainty and missing readings; missing records produce *unverified*, not a green status.
+- **Operating boundary:** bridge authority owns access, traffic control, permissions, disposal and structural decisions. The pad is removed after treatment; it is not a permanent coating, cathodic-protection system or structural reinforcement.
+
+## Performance Benchmarks
+
+| Metric (basis) | Published comparator | Patch design target / measurement gate |
+| --- | --- | --- |
+| Chloride removed from concrete | FHWA describes roughly 20–50% removal for a defined ECE process; residual chloride can remain and later re-enter.[1] | **Not yet measured.** Report paired depth profiles and sampling uncertainty for six patch vs six conventional ECE specimens; no 20–50% guarantee. |
+| Field treatment time and charge | A reported bridge-pile blanket trial ran 18 days at average 3.3 A/m², accumulating 1,350 A·h/m²; geometry, seawater electrolyte and temperature differ from a deck.[1] | **Not yet measured.** Record actual A·h/m², kWh/m² and elapsed time on matched specimens rather than promising a faster treatment. |
+| Liquid containment | FHWA field work describes electrolyte leakage through small cracks on one site; this is a failure example, not a numerical baseline.[1] | **≥95% free-liquid recovery by volume** in wet, inclined and simulated-rain tests, with measured input, collected output and uncertainty; not a chloride-removal rate. |
+| Installed economics | No comparable quoted full-service price is established here. | US$58/use pad-and-consumable planning estimate at 20 uses; record actual labor, access, lab, energy, waste and replacement costs separately. |
+
+These are historical research comparators and prospective gates, **not head-to-head measured results**. A trial fails if containment, electrical integrity, concrete condition or independently assessed chloride profiles fail pre-registered criteria; do not infer bridge service life from a short experiment.
+
+## Deployment Scenarios
+
+1. **Laboratory bridge-deck specimen:** a bridge-materials lab compares one-square-metre pads against engineer-designed conventional ECE and untreated references, checking cracked and inclined mock-ups before any public-road exposure.
+2. **Municipal winter-salt deck trial:** with bridge-authority permit and traffic closure, an engineer selects a small sound area where access, drainage capture and baseline cores are feasible. Nearby untreated/control areas and annual surveys distinguish local treatment from changing weather or later repairs.
+3. **Marine substructure research site:** a coastal owner tests a geometrically suitable, accessible surface only after designing secondary containment and accounting for saline background electrolyte; a failed chloride balance is reported rather than reclassified as success.
+
+## Risks & Mitigations
+
+- **False reassurance and nonuniform treatment:** extraction near one core can miss chloride elsewhere; map multiple depths and locations, retain controls, and keep bridge inspection and structural assessment independent of the ledger.[1][2]
+- **Chemical/electrical damage:** high charge or unsuitable electrolyte can harm concrete; FHWA reports softening and cracking under severe laboratory exposure.[1] An engineer sets material-specific limits, monitors anomalies and excludes prestressing absent specialist review.
+- **Leaks and waste:** cracked concrete, bad seals, rainfall and tank overflow can release contaminated liquid; use secondary bunds, leak testing, a normally-off interlock and approved waste handling. Stop immediately on unaccounted liquid.
+- **Durability and cost:** gaskets, liners, connectors and assays can outlive the economic case or drift out of calibration. Log uses, reject damaged hardware, measure whole-life costs and abandon the approach where conventional repairs perform better.
+
+## Vision for 2050
+
+If long-term pilots show durable corrosion control without hidden leakage or damage, a bridge owner in 2050 could order a targeted, auditable intervention instead of choosing between an undocumented spot treatment and a blanket repair. Each removable pad would travel with its own liquid balance and independent concrete evidence; failed sites would still move to conventional repair or replacement. This is a conditional infrastructure-maintenance scenario, not a forecast of safer bridges, lower emissions or extended life.
+
 ## Sources
 
 [1] https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/10069/005.cfm

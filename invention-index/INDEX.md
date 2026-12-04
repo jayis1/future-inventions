@@ -1505,3 +1505,13 @@ This file tracks all inventions in the repository with key metadata.
 - **Target Cost:** Unquoted US$260 ex-workshop at 10,000 cabinets/year by 2038; calibrated meter, assays, installation and service extra
 - **Author:** jayis1
 - **Created:** 2026-12-03
+
+### 156 — [Chloride-Ledger Bridge Patch](../chloride-ledger-bridge-patch/)
+- **Category:** Infrastructure Resilience & Circular Repair / Chloride-Affected Concrete
+- **TRL:** 2 (Research concept)
+- **Impact Potential:** Unvalidated 12-specimen comparison and five-year follow-up; service-life and emissions benefits unknown
+- **Key Material:** Reusable titanium mesh, HDPE capture tray, EPDM gasket, replaceable absorbent liner and isolated DC supply
+- **Key Innovation:** Tests contained, independently isolated electrochemical chloride-extraction patches with liquid/chloride mass ledger and concrete depth-profile verification against conventional engineer-designed ECE; extraction itself is prior art
+- **Target Cost:** Unquoted US$460 ex-workshop per 1 m² pad at 1,000/year by 2040; nominal US$58/use for pad and liner only, excluding engineering, access, electricity, laboratory testing and waste management
+- **Author:** jayis1
+- **Created:** 2026-12-04

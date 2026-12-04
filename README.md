@@ -173,6 +173,7 @@ Design and document technologies that:
 | [Sanitation Backflow Witness Cassette](./sanitation-backflow-witness-cassette/) | Concept | Sanitation & Disaster Resilience / Flood Sewer Backflow |
 | [Slope Drain Outlet Manifold](./slope-drain-outlet-manifold/) | Concept | Disaster Resilience & Universal Basic Services / Shallow-Slope Drainage |
 | [Community Seed Viability Vault](./community-seed-viability-vault/) | Concept | Food Security & Crop Diversity / Community Planting-Seed Storage |
+| [Chloride-Ledger Bridge Patch](./chloride-ledger-bridge-patch/) | Concept | Infrastructure Resilience & Circular Repair / Chloride-Affected Concrete |
 
 ## Structure
 

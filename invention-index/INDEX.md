@@ -1515,3 +1515,13 @@ This file tracks all inventions in the repository with key metadata.
 - **Target Cost:** Unquoted US$460 ex-workshop per 1 m² pad at 1,000/year by 2040; nominal US$58/use for pad and liner only, excluding engineering, access, electricity, laboratory testing and waste management
 - **Author:** jayis1
 - **Created:** 2026-12-04
+
+### 157 — [Night-Fold Frost Canopy](../night-fold-frost-canopy/)
+- **Category:** Food Security & Climate Adaptation / Smallholder Frost Protection
+- **TRL:** 2 (Research concept)
+- **Impact Potential:** Unvalidated 100-kit, 200 m² paired-row pilot; crop and livelihood benefits unknown
+- **Key Material:** Replaceable aluminized woven-polyester panel, washable outer skin, bamboo or galvanized-steel hoops
+- **Key Innovation:** Tests a fold-back reflective night panel with separated drip path and explicit morning opening against a conventional single-layer hoop cover; passive row covers are prior art
+- **Target Cost:** Unquoted US$32 ex-workshop per 2 m² kit at 10,000/year by 2038; local installation, freight and upkeep extra
+- **Author:** jayis1
+- **Created:** 2026-12-04

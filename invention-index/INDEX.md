@@ -1525,3 +1525,13 @@ This file tracks all inventions in the repository with key metadata.
 - **Target Cost:** Unquoted US$32 ex-workshop per 2 m² kit at 10,000/year by 2038; local installation, freight and upkeep extra
 - **Author:** jayis1
 - **Created:** 2026-12-04
+
+### 158 — [Nitrate Brine Custody Kiosk](../nitrate-brine-custody-kiosk/)
+- **Category:** Clean Water & Universal Basic Services / Well-Water Nitrate
+- **TRL:** 2 (Research concept)
+- **Impact Potential:** Unvalidated 100 L/day pilot; safe-water and health benefits unknown until independent verification
+- **Key Material:** Nitrate-selective anion-exchange resin, replaceable ion-exchange membranes, sealed HDPE waste tank
+- **Key Innovation:** Tests a fail-closed, two-bed drinking-water exchange kiosk with measured nitrate-brine custody and optional salt recovery against conventional exchange; both separation methods are prior art
+- **Target Cost:** Unquoted US$650 ex-workshop at 1,000/year by 2040; installation, laboratory tests, salt, power, service and permitted waste disposal extra
+- **Author:** jayis1
+- **Created:** 2026-12-04

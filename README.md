@@ -175,6 +175,7 @@ Design and document technologies that:
 | [Community Seed Viability Vault](./community-seed-viability-vault/) | Concept | Food Security & Crop Diversity / Community Planting-Seed Storage |
 | [Chloride-Ledger Bridge Patch](./chloride-ledger-bridge-patch/) | Concept | Infrastructure Resilience & Circular Repair / Chloride-Affected Concrete |
 | [Night-Fold Frost Canopy](./night-fold-frost-canopy/) | Concept | Food Security & Climate Adaptation / Smallholder Frost Protection |
+| [Nitrate Brine Custody Kiosk](./nitrate-brine-custody-kiosk/) | Concept | Clean Water & Universal Basic Services / Well-Water Nitrate |
 
 ## Structure
 

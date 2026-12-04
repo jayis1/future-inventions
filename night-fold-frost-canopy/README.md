@@ -31,3 +31,41 @@ A 100-kit pilot covers **200 m² of planted row per deployment**, not 200 m² of
 [1] FAO, *Frost protection: fundamentals, practice, and economics*, Volume 1, chapters on crop sensitivity and passive plant covers: https://www.fao.org/4/y7223e/y7223e08.htm — established cover mechanisms, variable protection and ventilation/labor limits.
 
 [2] FAO, *Frost protection: fundamentals, practice, and economics*, Volume 1, site selection and plant covers: https://www.fao.org/4/y7223e/y7223e0c.htm — distinguish radiation frost, soil heat and advective conditions; conventional hoop-covered crop comparators.
+
+## How It Works
+
+After a sunny day, the grower checks the local forecast and the crop's frost threshold, then unfolds the canopy over its anchored hoops before a predicted clear, calm frost. The 10 cm foliage gap keeps wet fabric off leaves. Soil and plants emit long-wave thermal radiation; a clean, low-emissivity inner surface is intended to reduce net radiative loss, while the two skins and comparatively still air slow convection. The soil's stored heat, not the reflective coating, supplies the energy. The 15 mm spacer is ventilated and may trade thermal resistance for drying; only paired trials can establish its net effect. Water should run along the outer skin to the outward-draining hem, not drip onto seedlings. At first safe daylight opening, the grower folds back the opaque panel and opens the end flaps to restore sunlight, access and airflow. The manual tab reports the position, not canopy temperature; it cannot detect frost or correct a missed opening. A wet, windy advective freeze strips heat faster than this passive enclosure can replace it.[1][2]
+
+## Technical Architecture
+
+**Mechanical path:** locally anchored bamboo or galvanized-steel hoops → reusable straps → tensioned outer polyester rain skin → 15 mm ventilated spacer → replaceable aluminized woven-polyester inner panel. A stitched drainage hem directs runoff away from the crop; washable mesh end vents allow deliberately adjustable airflow. All dimensions except the 2 m × 1 m footprint and 10 cm foliage clearance are provisional and require wind, sag, wash and UV-aging tests. Avoid bare cut metal edges and verify anchors in the actual soil before field use.
+
+**Information path:** weather forecast and calibrated field sensors → human decision to close → manual position tab → human morning inspection and opening. In a pilot, paired leaf-height and ambient-air probes, soil-temperature/moisture sensors and humidity loggers record the thermal response; time-stamped deployment, wind and injury observations accompany the sensor data. There is no controller, network or active heater. An operator must inspect drainage and clearance after rain and retire torn or shedding panels.
+
+## Performance Benchmarks
+
+All canopy figures below are **unverified design targets**, not field measurements. Compare the same crop and exposure on matched 2 m² rows over at least 20 eligible clear, calm nights (−3 to +1 °C ambient minimum, wind <3 m/s, no snow). Randomize treatments and log separate leaf and ambient temperatures; report both medians and night-by-night failures. FAO's contextual estimate of roughly 1–5 °C for some covers versus *uncovered* crops is not a benchmark for incremental improvement over a conventional cover.[1]
+
+| Metric | Present comparator / evidence | Proposed test or target |
+| --- | --- | --- |
+| Leaf-temperature minimum | Matched conventional single-layer hoop cover; no site-specific result yet | Median paired difference ≥1.0 °C over 20 eligible nights; probes calibrated to ±0.2 °C; report uncertainty and adverse nights |
+| Frost injury and yield | Conventional cover and uncovered rows; no measured baseline | Blind injury scores, survival and harvested yield over two frost seasons; **no numerical gain promised** |
+| Installed area and heat input | Ordinary 2 m² hoop cover; measured labor and purchased input to be logged | 2 m² per kit; **0 Wh of purchased operating energy** for the manual canopy (not zero embodied energy or labor) |
+| Handling and service life | Time and replacement rate for locally available conventional cover, measured in pilot | Morning open and evening close times recorded per kit; 2-year panel life is a target, not a result |
+| Unit cost | Obtain local comparable-cover quotes and fully loaded installation costs | US$32 ex-workshop at 10,000/year in 2038 is an unquoted bill-of-materials target, not today's selling price |
+
+Even an achieved temperature difference does not establish a crop-yield benefit: damage depends on the plant's tissue temperature, exposure duration and growth stage. Stop superiority claims if paired intervals include zero or canopy plots have worse disease or injury.
+
+## Deployment Scenarios
+
+1. **Small vegetable grower:** close a few short nursery rows before a forecast radiative-frost night; open at dawn to prevent opaque daytime shading. A local ordinary cover remains the fallback if the canopy is damaged.
+2. **Community seedling nursery:** assign one trained operator a row map and opening checklist; log frost injury and survival against neighboring conventional-cover rows rather than extrapolating from a single protected night.
+3. **Cooperative trial plot:** rotate canopy, conventional cover and uncovered treatments across matched beds, with a shared sensor kit and independent injury scoring. This is a validation setting, not a product-performance claim.
+
+## Risks & Mitigations
+
+Wind uplift, heavy rain or snow can pull stakes free or collapse a hoop: qualify local anchoring and a site-specific wind limit, suspend use outside the tested envelope, and remove snow loads rather than assuming a rating. Dew, icing or a clogged drain can make the reflective panel conductive, wet the foliage or increase disease: inspect clearance, vents and hem each morning, clean and dry panels, and log humidity and disease. Coating abrasion, UV aging and shed polyester fragments can erase the optical benefit and pollute beds: test wet/dry emissivity and aging, replace damaged panels, reuse hoops and arrange collection where recycling exists. Missed opening may overheat or shade plants, while an early opening loses frost protection: use a morning checklist with a named operator; position tabs are not alarms. Unexpected deeper or windy freezes require conventional local frost measures or accepting loss, not an assurance of protection. Field trials must define crop-specific injury and stop criteria before deployment and include worker-safe access around straps and stakes.
+
+## Vision for 2050
+
+If replicated trials show an incremental, economically worthwhile benefit, local workshops could make repairable panels sized for high-value short rows, while cooperatives share calibrated frost logs and replacement parts. A future canopy could become a familiar, manually serviceable seasonal tool—not universal climate control. The better 2050 outcome may instead be evidence that inexpensive ordinary covers work just as well, allowing growers to avoid an unnecessary material stream.

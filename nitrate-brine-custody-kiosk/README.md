@@ -37,6 +37,50 @@ A successful **single** 100 L/day kiosk could offer up to **36.5 m³/year** of *
 - **Microbial hazards and co-contaminants:** this module is **not disinfection**. Protect and separately disinfect the source as locally required; assay microbial quality and other local hazards. Verify chloride increase and materials leachables. Do not serve infant formula or claim potable use without relevant local drinking-water approval and independent verification of the **combined** nitrate/nitrite criterion.
 - **Development path:** bench testing of nitrate/sulfate breakthrough, brine recovery and valve fault injection; two-season field comparison with conventional exchange; independent water and waste certification; community-managed deployment only after jurisdictional approval, plausibly within 10–20 years. If the optional loop fails cost/energy/recovery tests, retain the sealed-waste exchange configuration. No military, surveillance or population-control use is intended.
 
+## How It Works
+
+A site-qualified raw-water line enters the prefilter and an isolated 5 L resin bed; the standby bed has no bypass to the drinking tap. Chloride-form anion exchange retains nitrate while releasing chloride, so a failed prefilter, competing sulfate or an exhausted bed can change the outlet composition. At start-up and after each bed change, direct water to the non-potable hold tank. A verified outlet sample, approved site-specific test schedule and unexpired service-volume counter are all prerequisites for opening the dispense valve; a meter reading or conductivity alone is not nitrate evidence. This treatment is not disinfection.[4]
+
+At the service limit, close the dispensing path, isolate the bed, regenerate it with measured NaCl and route *all* brine and rinse to a sealed waste container. Assign that container a batch ID, measure its volume and take a representative sample for nitrate/nitrite and salinity analysis. A signed card links raw/product laboratory results, salt input, meter readings, seal ID and the handler's receiving receipt. A receipt proves transfer, not final treatment or destruction. Never mix non-potable hold water into a drinking-water line; its disposal path also needs local approval. The optional membrane loop is a separate experiment on retained brine only, with both its reuse stream and nitrate-rich reject accounted for.
+
+## Technical Architecture
+
+**Water path:** protected source → prefilter → keyed selection of one exchange bed → sample port → normally closed dispensing valve; start-up and failed-quality flow → separately labeled hold tank. **Residual path:** isolated exhausted bed → metered regenerant → sealed, vented compatible HDPE container in secondary containment → authorized transporter and accepted receiving facility. Backflow prevention, food-contact materials and appropriate disinfecting treatment require site-level engineering and approval. The two paths must never share an open outlet.
+
+**Control and evidence path:** mechanical key/valve interlock plus independent high-level float inhibit regeneration; loss of power closes the potable valve. A local volume counter and paper batch card work offline; any later electronic copy is secondary to reconciled physical readings and seal/receipt numbers. On sensor disagreement, missing lab result, full container, broken seal or absent collector, quarantine the batch and stop rather than override the interlock. Bench tests must verify fail-closed behavior, including stuck valves, disconnected float, blocked vent and restart after outage.
+
+## Performance Benchmarks
+
+All kiosk values below are **design targets for a future qualified pilot**, not measured results. The only established comparator here is conventional ion exchange: it removes nitrate from product water but leaves nitrate in a regenerant waste stream; a custody protocol adds accountability, not extra nitrate removal.[4] No published like-for-like benchmark for this proposed kiosk is claimed.
+
+| Metric and condition | Existing practice / reference | Proposed pilot gate |
+| --- | --- | --- |
+| Drinking-water nitrate and nitrite, mg/L as ions | WHO guideline: 50 NO₃⁻, 3 NO₂⁻, with combined ratio ≤1.[4] | At inlet ≤80 mg/L NO₃⁻ and separately qualified chemistry, independently verify outlet ≤20 mg/L NO₃⁻ and ≤0.3 mg/L NO₂⁻ plus local requirements; otherwise no release. |
+| Nitrate reduction, qualified inlet → outlet | WHO reports central-treatment technologies including exchange can remove >80% and reach effluent as low as 13 mg/L; this is **not** a small-kiosk result or like-for-like test.[4] | At 80 → 20 mg/L, modeled reduction is 75%; no claim of beating central treatment. Validate with site water. |
+| Service interval at 100 L/day | Site-specific resin breakthrough and sulfate competition determine interval; no transferable fixed figure.[4] | ≥700 L between qualified bed swaps, to be challenged through repeated regenerations. |
+| Salt and electricity per candidate output | No comparable field baseline supplied. | ≤1 kg NaCl per 700 L and ≤1 kWh/m³, including any optional recovery loop; meter and report actual values. |
+| Residual custody | Conventional exchange transfers removed nitrate to spent regenerant.[4] | Reconcile every regenerated batch to a sealed container and accepted off-site receipt; verify disposition separately. |
+
+At the illustrative 80 → 20 mg/L NO₃⁻ and 100 L/day, the *difference across the water stream* is 6 g/day; a complete balance also requires measured raw, product, hold, regenerant and rinse flows and concentrations. Do not equate this difference to destroyed nitrate or to nitrate-as-nitrogen. See [IMPACT_ANALYSIS.md](IMPACT_ANALYSIS.md) for conditional projections.
+
+## Deployment Scenarios
+
+1. **Shared agricultural well:** a community operator fills reusable containers during staffed hours, after independently verifying source hazards and the nitrate/nitrite quality gate. The municipality or contracted handler collects sealed brine; if collection lapses, dispensing stops and an independently safe water source takes over.
+2. **Seasonal rural clinic collection point:** a licensed water supplier operates a kiosk only if local drinking-water approval, microbial controls, lab turnaround and emergency alternate supply are in place. No infant-formula use is implied by a design target.
+3. **Remote service cooperative:** one trained team exchanges beds and containers across several small sites, logging each physical batch separately. Route planning must include worst-case tank fill and a receiving facility willing and permitted to accept the actual waste composition.
+
+## Risks & Mitigations
+
+- **Unsafe product:** sulfate displacement, nitrate breakthrough, nitrite, microbial contamination and other unremoved pollutants require source qualification, independent assays, conservative bed limits and a fail-closed tap; no online conductivity surrogate certifies safety.[4]
+- **Spills and cross-connections:** incompatible fittings, corrosion, siphoning, blocked vents, leakage and overflow require keyed separation, backflow protection, chemical-compatible vessels, secondary containment, high-level cutout and inspection before restart. The 10 L/week figure is only an unvalidated tank-sizing hypothesis.
+- **False custody:** switched containers, duplicate cards, forged receipts or clock errors require unique seals, signed meter snapshots, transporter/receiver reconciliation and exception logs. A missing receiving confirmation is an unresolved batch, not successful disposal.
+- **Interrupted service or unauthorized handling:** a power failure, full tank, failed float or collector no-show closes dispensing and disables regeneration; operators use a verified alternate source. Restrict service keys, retain only operational batch data, and prohibit remote override of local interlocks.
+- **Waste and economics:** salt-rich, nitrate-bearing liquid cannot be assumed safe for dilution, drain disposal or fertilizer use. Confirm local waste classification, authorized transport and facility acceptance; compare full lifecycle cost with ordinary exchange before scaling. Optional electrodialysis must not create an untracked reject.
+
+## Vision for 2050
+
+If long-duration pilots demonstrate water quality, affordable service and lawful residual disposition, community water points could display a verifiable chain from a tested well to every sealed spent-brine container. The future worth building is not a magical nitrate-free filter: it is small-scale treatment that stays shut when evidence or waste capacity runs out. Source protection and safe alternative supply remain the first choices wherever they are practicable.
+
 ## Sources
 
 [4] https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/nitrate-and-nitrite-fact-sheet-2022.pdf

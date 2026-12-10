@@ -176,6 +176,7 @@ Design and document technologies that:
 | [Chloride-Ledger Bridge Patch](./chloride-ledger-bridge-patch/) | Concept | Infrastructure Resilience & Circular Repair / Chloride-Affected Concrete |
 | [Night-Fold Frost Canopy](./night-fold-frost-canopy/) | Concept | Food Security & Climate Adaptation / Smallholder Frost Protection |
 | [Nitrate Brine Custody Kiosk](./nitrate-brine-custody-kiosk/) | Concept | Clean Water & Universal Basic Services / Well-Water Nitrate |
+| [Segregated Sprayer Rinsate Dock](./segregated-sprayer-rinsate-dock/) | Concept | Clean Water & Sustainable Agriculture / Pesticide Point-Source Containment |
 
 ## Structure
 

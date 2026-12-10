@@ -1535,3 +1535,13 @@ This file tracks all inventions in the repository with key metadata.
 - **Target Cost:** Unquoted US$650 ex-workshop at 1,000/year by 2040; installation, laboratory tests, salt, power, service and permitted waste disposal extra
 - **Author:** jayis1
 - **Created:** 2026-12-04
+
+### 159 — [Segregated Sprayer Rinsate Dock](../segregated-sprayer-rinsate-dock/)
+- **Category:** Clean Water & Sustainable Agriculture / Pesticide Point-Source Containment
+- **TRL:** 2 (Research concept)
+- **Impact Potential:** Unvalidated 20-site, two-season pilot; water-quality and health benefits unknown
+- **Key Material:** Bunded HDPE tray, keyed polypropylene fittings, sealed secondary tank and replaceable straw-soil-compost biomixture
+- **Key Innovation:** Tests physically segregated batch custody and no-discharge containment against maintained conventional lined biobeds; biobeds themselves are prior art
+- **Target Cost:** Unquoted US$420 ex-workshop at 10,000/year by 2040; installation, testing, permits, service and waste disposal extra
+- **Author:** jayis1
+- **Created:** 2026-12-10

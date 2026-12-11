@@ -177,6 +177,7 @@ Design and document technologies that:
 | [Night-Fold Frost Canopy](./night-fold-frost-canopy/) | Concept | Food Security & Climate Adaptation / Smallholder Frost Protection |
 | [Nitrate Brine Custody Kiosk](./nitrate-brine-custody-kiosk/) | Concept | Clean Water & Universal Basic Services / Well-Water Nitrate |
 | [Segregated Sprayer Rinsate Dock](./segregated-sprayer-rinsate-dock/) | Concept | Clean Water & Sustainable Agriculture / Pesticide Point-Source Containment |
+| [Bridge Scour History Witness](./bridge-scour-history-witness/) | Concept | Disaster Resilience & Infrastructure / Bridge Flood-Scour Monitoring |
 
 ## Structure
 

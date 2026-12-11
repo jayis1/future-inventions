@@ -1545,3 +1545,13 @@ This file tracks all inventions in the repository with key metadata.
 - **Target Cost:** Unquoted US$420 ex-workshop at 10,000/year by 2040; installation, testing, permits, service and waste disposal extra
 - **Author:** jayis1
 - **Created:** 2026-12-10
+
+### 160 — [Bridge Scour History Witness](../bridge-scour-history-witness/)
+- **Category:** Disaster Resilience & Infrastructure / Bridge Flood-Scour Monitoring
+- **TRL:** 2 (Research concept)
+- **Impact Potential:** Unvalidated 20-site, two-flood-season pilot; safety and access benefits unknown
+- **Key Material:** Replaceable stainless/HDPE thermal cartridges, magnetic sliding collar, solar-fed offline logger
+- **Key Innovation:** Tests independently logged thermal bed-position and mechanical maximum-scour memory with an explicit unknown state against conventional scour monitors; both sensing methods are prior art
+- **Target Cost:** Unquoted US$380 ex-workshop at 1,000/year in 2040 US dollars; engineering, installation and service extra
+- **Author:** jayis1
+- **Created:** 2026-12-11

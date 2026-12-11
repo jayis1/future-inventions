@@ -31,6 +31,46 @@ A 20-site, two-flood-season research pilot would compare time-stamped maximum-de
 
 Technical test plan: [SPECIFICATION.md](./SPECIFICATION.md).
 
+## How It Works
+
+A bridge engineer selects a vulnerable, accessible point beside—not through—the pier, approves a non-load-bearing mounting detail and surveys the carrier and separate collar guide against a stable bridge datum. Eight 0.25 m cartridges span 2 m. During high water, the controller delivers a measured, current-limited heat pulse to each sealed stainless-shell cartridge and compares its two thermistors' baseline-corrected cooling curves with site-calibrated wet-sediment and free-water response distributions. Different heat transfer *may* locate the present bed boundary; silt, pore flow, stagnant water and ice can erase the distinction, in which case the result is **unknown**, not a fabricated depth. The independently sliding magnetic collar follows bed lowering and retains its deepest reached position after infill, subject to jamming and guide movement. Neither instrument directly measures footing strength.[2][3]
+
+Each record binds device ID, calibrated datum, clock time, raw thermal traces, delivered energy, water level, collar position, uncertainty interval and health flags. The operator surveys the mounting datum again after floods; movement invalidates comparisons until reconciled. A verified collar crossing remains an inspection trigger even when the thermal estimate later shows deposition. A missing sample, stale clock, lost power, disagreement or unreadable witness yields **unknown**. Staff use dry-access local readout or paper export after communications loss; qualified bridge personnel apply their own scour plan and decide inspections or closures.
+
+## Technical Architecture
+
+**Wet end → edge logger → human review:** replaceable HDPE/stainless cartridges, separate guided collar and protected water-level pickup feed isolated switches and an offline logger with nonvolatile event records. A solar panel charges a replaceable battery; voltage, pulse current and heartbeat are logged with measurements. Site calibration stores response distributions and datum/sensor identifiers, not a universal bed threshold. The classifier outputs a plausible elevation interval and validity state; a separate rule compares valid observations with a site-specific engineer-set action elevation without collapsing the thermal and collar evidence into one score. A local status display distinguishes **inspection needed**, **no threshold crossing observed** (only for valid coverage), and **unknown**. Optional export is one-way evidence transfer, not automatic bridge control. Mounting, wiring and retrieved hardware must remain serviceable without penetrating the load-bearing pier or entering floodwater.
+
+## Performance Benchmarks
+
+These are **unvalidated prototype targets, not measured results**. Conventional sonar can track a current bed and sliding-collar systems can retain maximum scour; neither is a like-for-like quantified baseline for this proposed paired, serviceable design.[2] Published active thermal sensing establishes a research comparator, not evidence that this implementation outperforms it.[3] The pilot must measure both comparators at the *same site and event* before claiming an advantage.
+
+| Metric | Proposed target and test conditions | Current comparator / evidence gap |
+| --- | --- | --- |
+| Bed-boundary localization | Correct 0.25 m interval for ≥95% of **classifiable** blind flume profiles across sand/silt/gravel, 0–25 °C and 0–2 m/s; also report abstention rate and uncertainty | Surveyed bed is ground truth; matched sonar error must be measured, not assumed |
+| Maximum-depth memory | Within one 0.25 m interval during controlled scour/refill; jammed collar must be flagged | Compare separate collar guide against surveyed deepest bed, including induced jams |
+| Crossing latency | ≤15 min from confirmed crossing while powered, **only if** pulse and readout complete within the 15 min sampling interval and crossing persists; test worst-case timing and report missed events | Compare time-synchronised reference monitor and log clock drift |
+| Fault indication | Zero false “no threshold crossing observed” indications in a predeclared injected-fault suite; not a field safety guarantee | Test broken leads, mounting drift, ice, burial, loss of power and sensor disagreement |
+| Energy and service | ≤160 J per eight-pulse profile (1 W × 20 s each), ≈0.178 W pulse average at 15 min intervals; <0.5 W *total* event-mode target; quarterly inspection target | Meter logger, sensor and charging losses; 100 Wh usable battery has a theoretical seven-day ceiling of 0.595 W average before any additional reserve; 0.5 W would consume 84 Wh, leaving 16 Wh from the stated usable capacity |
+| Cost and durability | US$380 ex-workshop planning allocation at 1,000/year in 2040 dollars; two flood seasons at 20 sites | No vendor quotes, installed-cost benchmark or field uptime yet; report actual installed cost, failures and unusable-data fraction |
+
+## Deployment Scenarios
+
+- **Flash-flood rural crossing:** A road authority surveys a protected pier location before storm season. After a rise, crews retrieve the offline history from safe access; a retained collar excursion prompts their prescribed inspection even if sediment has returned.
+- **Debris-prone urban bridge:** A bridge engineer trials a guarded probe alongside conventional survey/sonar at one pier, checking whether strikes or local turbulence make readings unusable. An unknown state prompts standard post-event inspection rather than delaying it.
+- **Remote seasonal crossing:** A small authority uses local solar power and logged evidence where telemetry is unreliable. Scheduled dry-season service replaces cartridges and battery; no alert receipt is presumed during a communications outage.
+
+## Risks & Mitigations
+
+- **False bed classification or unrepresentative point:** pore flow, temperature gradients, sediment type and spatially uneven scour can confuse the thermal boundary. Blind multi-sediment flume tests, surveyed controls and explicit abstention precede any site-specific threshold use; one point never certifies a whole foundation.
+- **Datum drift or damaged mechanics:** debris, abrasion, corrosion, fouling, freeze–thaw, burial and a stuck collar can produce plausible but wrong history. Independently survey datum after floods, inspect guide travel from safe access, compare sensors without voting away disagreement, and replace sealed modules; inability to confirm travel means unknown.
+- **Lost or tampered evidence:** dead battery, stale clock, disconnected export or corrupted records can hide an event. Log health and sequence numbers, use integrity checks and operator-controlled read-only exports, and treat gaps or unverified timestamps as unknown; test recovery under power interruption. No network link is required for basic operation.
+- **Installation and lifecycle harm:** mounting can alter hydraulics, snag debris or damage habitat; installation needs structural/hydraulic approval and environmental permits where applicable. Reject unsafe sites, keep hardware outside the load path, inspect after floods and retrieve batteries, polymers and metal at end of life. The authority owns records and controls access; no personal surveillance is needed.
+
+## Vision for 2050
+
+If independent pilots show that dual histories improve *interpretation* without hiding invalid readings, bridge owners could maintain a repairable record of where riverbeds moved during floods, alongside surveys and engineering inspection. Standardized raw-event exports could help engineers compare seasonal changes across sites. This is a conditional infrastructure practice, not a forecast of prevented collapses or a replacement for trained inspection: unreadable evidence still means investigate.
+
 ## Sources
 
 [1] https://pubs.usgs.gov/of/2005/1374 — USGS Bridge Scour Monitoring Methods at Three Sites in Wisconsin

@@ -1555,3 +1555,13 @@ This file tracks all inventions in the repository with key metadata.
 - **Target Cost:** Unquoted US$380 ex-workshop at 1,000/year in 2040 US dollars; engineering, installation and service extra
 - **Author:** jayis1
 - **Created:** 2026-12-11
+
+### 161 — [Solar Glass Custody Bench](../solar-glass-custody-bench/)
+- **Category:** Circular Materials & Renewable Energy / Photovoltaic Module End-of-Life
+- **TRL:** 2 (Research concept)
+- **Impact Potential:** Unvalidated 20-module/shift pilot; downstream glass acceptance and environmental benefit unknown
+- **Key Material:** Replaceable FeCrAl resistance ribbon, steel capture tray, HEPA/appropriate vapor filtration and isolated low-voltage supply
+- **Key Innovation:** Tests qualified c-Si module admission and independently assayed, mass-accounted fraction release around prior-art heated-wire separation against conventional recycling
+- **Target Cost:** Unquoted US$12,000 ex-workshop at 200/year; ventilation, labor, testing, collection and licensed waste handling extra
+- **Author:** jayis1
+- **Created:** 2026-12-11

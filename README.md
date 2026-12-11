@@ -178,6 +178,7 @@ Design and document technologies that:
 | [Nitrate Brine Custody Kiosk](./nitrate-brine-custody-kiosk/) | Concept | Clean Water & Universal Basic Services / Well-Water Nitrate |
 | [Segregated Sprayer Rinsate Dock](./segregated-sprayer-rinsate-dock/) | Concept | Clean Water & Sustainable Agriculture / Pesticide Point-Source Containment |
 | [Bridge Scour History Witness](./bridge-scour-history-witness/) | Concept | Disaster Resilience & Infrastructure / Bridge Flood-Scour Monitoring |
+| [Solar Glass Custody Bench](./solar-glass-custody-bench/) | Concept | Circular Materials & Renewable Energy / Photovoltaic Module End-of-Life |
 
 ## Structure
 
